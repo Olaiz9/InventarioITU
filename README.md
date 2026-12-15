@@ -2,7 +2,7 @@
 
 Aplicación web para la gestión centralizada del inventario de equipos informáticos de los laboratorios del ITU Mendoza. Permite consultar, registrar, editar y eliminar equipos, gestionar responsables técnicos, y visualizar estadísticas de ocupación por laboratorio.
 
-Este módulo es la **capa de presentación y lógica de negocio** del proyecto integrador (`inventario-web`), desarrollado por Sol Melocchi. Se integra con dos bases de datos (SQL Server y MongoDB) y con el servicio de autenticación LDAP/Active Directory desarrollado por otro integrante del equipo.
+Este módulo es la **capa de presentación y lógica de negocio** del proyecto integrador (`inventario-web`), con interfaz y aplicación web desarrolladas por Sol Melocchi dentro del proyecto grupal. Se integra con dos bases de datos (SQL Server y MongoDB) y con el servicio de autenticación LDAP/Active Directory desarrollado por otro integrante del equipo.
 
 ---
 
@@ -20,6 +20,7 @@ Este módulo es la **capa de presentación y lógica de negocio** del proyecto i
 - [Despliegue con Docker y Kubernetes](#despliegue-con-docker-y-kubernetes)
 - [Arquitectura de Red e Infraestructura del Proyecto](#arquitectura-de-red-e-infraestructura-del-proyecto)
 - [Problemas conocidos y troubleshooting](#problemas-conocidos-y-troubleshooting)
+- [Equipo de Desarrollo](#equipo-de-desarrollo)
 
 ---
 
@@ -229,4 +230,12 @@ El sistema se despliega sobre un laboratorio de red segmentado y aislado mediant
 
 ---
 
-_Proyecto Integrador EGI, ITU Mendoza, 2026._
+## Equipo de Desarrollo
+
+Proyecto integrador (EGI) desarrollado en el **Instituto Tecnológico Universitario (ITU - UNCUYO)**:
+
+* **Bruno Olaiz** ([@Olaiz9](https://github.com/Olaiz9)) — *Orquestación, redes y despliegue en Kubernetes*
+* **Carla Méndez**
+* **Sol Melocchi**
+* **Augusto Rojas**
+* **Lucas Vicino**
